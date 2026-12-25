@@ -3,12 +3,26 @@ const art = {
  colony: `<svg viewBox="0 0 480 200" aria-hidden="true"><rect width="480" height="200" fill="#3a3024"/><g fill="none" stroke="#c5a375" stroke-width="2" opacity=".65"><path d="M240 0V45Q240 70 160 80T85 150M240 45Q240 70 320 80T395 150M160 80L205 160M320 80L275 160M85 150L45 190M395 150L440 190"/>${[[240,45,14],[160,80,25],[320,80,25],[85,150,30],[395,150,30],[205,160,19],[275,160,19]].map(([x,y,r])=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*.55}" fill="#68523b"/>`).join('')}</g>${Array.from({length:55},(_,i)=>`<circle cx="${(i*83+17)%480}" cy="${(i*47+11)%200}" r="1" fill="#d6b98e" opacity=".35"/>`).join('')}</svg>`
 };
 const root=document.querySelector('#projects');
-const projects=window.PROJECTS || [];
+// Use GitHub push timestamps recorded when refreshing the catalog.
+const pushTime = project => Date.parse(project.pushedAt) || 0;
+const projects = [...(window.PROJECTS || [])].sort((a,b) => pushTime(b) - pushTime(a));
 document.querySelector('#count').textContent=String(projects.length).padStart(2,'0')+' ENTRIES';
 for(const p of projects){
  const card=document.createElement(p.url?'a':'article');card.className='project';
  if(p.url){card.href=p.url;}
- const visual=document.createElement('div');visual.className='visual';visual.innerHTML=art[p.art]||art.terrain;card.append(visual);
+ const visual=document.createElement('div');visual.className='visual';
+ const fallback = () => { visual.innerHTML = art[p.art] || art.terrain; };
+ if (p.image) {
+   const image = new Image();
+   image.alt = '';
+   image.loading = 'lazy';
+   image.onerror = fallback;
+   image.src = p.image;
+   visual.append(image);
+ } else {
+   fallback();
+ }
+ card.append(visual);
  const content=document.createElement('div');content.className='content';
  const meta=document.createElement('div');meta.className='meta';
  const category=document.createElement('span');category.textContent=p.category;
