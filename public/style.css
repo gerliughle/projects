@@ -7,3 +7,7 @@
   .wiki img{height:100%;object-fit:cover}
   .wiki .content{padding:clamp(24px,3vw,40px)}
 }
+.content .milestone{display:grid;grid-template-columns:3rem 1fr;font-size:14px;margin-top:8px}
+.content p:not(.milestone) + .milestone{margin-top:16px}
+.milestone strong{color:var(--accent);font:12px/1.85 ui-monospace,monospace;text-transform:uppercase}
+.wiki .content p + p:not(.milestone){margin-top:12px}

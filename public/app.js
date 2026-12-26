@@ -31,5 +31,16 @@ for(const p of projects){
  const status=document.createElement('span');status.className=p.url?'status live':'status';status.textContent=p.url?'OPEN ↗':'COMING SOON';meta.append(category,status);
  const title=document.createElement('h3');title.textContent=p.name;
  const desc=document.createElement('p');desc.textContent=p.description;
- content.append(meta,title,desc);card.append(content);root.append(card);
+ content.append(meta,title,desc);
+ for (const key of ['now', 'next']) {
+   if (!p[key]) continue;
+   const row = document.createElement('p');
+   row.className = 'milestone';
+   const label = document.createElement('strong');
+   label.textContent = key;
+   row.append(label, p[key]);
+   content.append(row);
+ }
+ card.append(content);
+ root.append(card);
 }
