@@ -42,8 +42,8 @@
 .play{background:var(--accent);color:var(--bg);padding:12px 22px;font-weight:650;border-radius:30px}
 .play:hover{background:var(--ink)}
 .freight{display:grid;grid-template-columns:2fr 3fr;gap:5%;align-items:center;margin-bottom:64px}
-.freight h2{font:normal clamp(28px,3vw,38px)/1.15 Georgia,serif;margin:0}
-.freight p{color:var(--muted)}
+.freight h2,.voyage h2{font:normal clamp(28px,3vw,38px)/1.15 Georgia,serif;margin:0}
+.freight p,.voyage p{color:var(--muted)}
 @media(max-width:800px){
  .freight{grid-template-columns:1fr;gap:8px}
  .lake div{background:linear-gradient(transparent 20%,#09160fee)}
@@ -59,7 +59,8 @@
 .crossing .freight{margin-bottom:24px}
 .crossing .freight a{color:var(--accent)}
 .crossing .freight a:hover{text-decoration:underline}
-.passage-shots{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:60px}
+.voyage{max-width:72ch;margin:0 0 60px}
+.passage-shots{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:36px}
 .passage-shots img{aspect-ratio:16/9;object-fit:cover}
 @media(max-width:600px){
  .passage img{height:clamp(550px,161vw,740px);object-position:center 30%}
@@ -85,4 +86,20 @@
 }
 @media(max-width:420px){
   .section-head .eyebrow{letter-spacing:.04em;font-size:10px}
+}
+
+/* Terrarium */
+.mountain img{min-height:420px;object-fit:cover}
+.mountain div{background:linear-gradient(25deg,#081812fa,transparent 68%)}
+.landscapes{margin-bottom:64px}
+.landscapes h2{font:normal clamp(28px,3vw,38px)/1.15 Georgia,serif;margin:0}
+.landscapes p{max-width:72ch;color:var(--muted);margin:16px 0}
+.landscapes p:last-of-type{margin-bottom:32px}
+.landscape-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.landscape-grid a{font-size:14px;color:var(--muted)}
+.landscape-grid a:hover{color:var(--accent)}
+.landscape-grid img{margin-bottom:8px;aspect-ratio:16/9;object-fit:cover}
+@media(max-width:640px){
+ .landscape-grid{grid-template-columns:1fr}
+ .mountain div{background:linear-gradient(transparent 25%,#081812f5)}
 }
