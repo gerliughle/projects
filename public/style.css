@@ -69,3 +69,20 @@
  .passage .play{margin-top:auto}
  .passage-shots{grid-template-columns:1fr}
 }
+
+/* Featured projects */
+.featured{display:grid;gap:24px;margin-bottom:56px}
+.featured h3{font-size:clamp(30px,3.2vw,40px);line-height:1.12;margin:18px 0 12px}
+.featured .content{padding:clamp(22px,3vw,34px)}
+.featured .content p:not(.milestone){font-size:16px;margin-bottom:18px}
+.hangar .section-head{flex-wrap:wrap;padding-bottom:16px}
+.hangar h1{margin:0;font-size:clamp(36px,6vw,56px)}
+.hangar{margin-bottom:56px}
+@media(min-width:800px){
+  .featured .project{display:grid;grid-template-columns:49% 51%;align-items:center}
+  .featured .visual{position:relative;aspect-ratio:auto;align-self:stretch;min-height:290px}
+  .featured .visual img,.featured .visual svg{position:absolute;inset:0}
+}
+@media(max-width:420px){
+  .section-head .eyebrow{letter-spacing:.04em;font-size:10px}
+}
