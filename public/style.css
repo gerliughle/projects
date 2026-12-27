@@ -11,3 +11,61 @@
 .content p:not(.milestone) + .milestone{margin-top:16px}
 .milestone strong{color:var(--accent);font:12px/1.85 ui-monospace,monospace;text-transform:uppercase}
 .wiki .content p + p:not(.milestone){margin-top:12px}
+.hangar{margin-top:3rem}
+.hangar .eyebrow,.hangar summary,.studio-links a{color:var(--accent)}
+.hangar .eyebrow{text-transform:uppercase;text-align:right}
+.hangar p{max-width:76ch;color:var(--muted);margin:8px 0 20px}
+.hangar figure{margin:0;min-width:0}
+.hangar figure a,.hangar img{display:block;border-radius:12px}
+.hangar img{width:100%;height:auto}
+.hangar img:hover{outline:1px solid var(--accent)}
+.hangar figcaption,.hangar small{display:block;color:var(--muted);font-size:13px;margin-top:8px}
+.hangar details{border-block:1px solid var(--line);margin:20px 0 28px}
+.hangar summary{cursor:pointer;padding:14px 0;font-size:14px}
+.workshop,.studio{display:grid;gap:20px;margin-bottom:20px}
+.workshop{grid-template-columns:repeat(3,1fr)}
+.studio{grid-template-columns:2fr 3fr;align-items:center}
+.studio-links{display:flex;gap:20px;font-size:14px}
+.studio-links a:hover{text-decoration:underline}
+.portrait-bay{display:none}
+@media(max-width:700px){
+ .studio,.workshop{grid-template-columns:1fr}
+ .wide-bay{display:none}
+ .portrait-bay{display:block}
+}
+.world img{width:100%;height:auto;display:block;border-radius:14px}
+.lake{position:relative;margin:24px 0 42px;color:white}
+.lake div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:end;padding:5%;border-radius:14px;background:linear-gradient(150deg,transparent 30%,#09160f55),linear-gradient(30deg,#09160ff5,transparent 66%)}
+.lake .eyebrow{color:white;text-transform:uppercase}
+.lake h1{font-size:clamp(44px,8vw,90px);margin:10px 0 0}
+.lake p{margin:0 0 20px;font-size:clamp(16px,2vw,22px)}
+.play{background:var(--accent);color:var(--bg);padding:12px 22px;font-weight:650;border-radius:30px}
+.play:hover{background:var(--ink)}
+.freight{display:grid;grid-template-columns:2fr 3fr;gap:5%;align-items:center;margin-bottom:64px}
+.freight h2{font:normal clamp(28px,3vw,38px)/1.15 Georgia,serif;margin:0}
+.freight p{color:var(--muted)}
+@media(max-width:800px){
+ .freight{grid-template-columns:1fr;gap:8px}
+ .lake div{background:linear-gradient(transparent 20%,#09160fee)}
+ .lake .eyebrow{font-size:10px}
+}
+
+/* The Long Crossing */
+.crossing{--accent:#f7ce93}
+.passage img{min-height:350px;object-fit:cover;object-position:65% center}
+.passage div{justify-content:center;background:linear-gradient(90deg,#081b28ef,transparent 68%)}
+.passage h1{font-size:clamp(48px,6.6vw,78px);line-height:.96}
+.passage p{max-width:46%;font-size:clamp(16px,1.65vw,19px);margin-top:14px;text-wrap:balance}
+.crossing .freight{margin-bottom:24px}
+.crossing .freight a{color:var(--accent)}
+.crossing .freight a:hover{text-decoration:underline}
+.passage-shots{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:60px}
+.passage-shots img{aspect-ratio:16/9;object-fit:cover}
+@media(max-width:600px){
+ .passage img{height:clamp(550px,161vw,740px);object-position:center 30%}
+ .passage div{justify-content:flex-start;padding:8% 6%;background:linear-gradient(#081b28ef,#081b2899 34%,transparent 55%,transparent 78%,#081b28bd)}
+ .passage h1{font-size:clamp(46px,13vw,66px)}
+ .passage p{max-width:19em}
+ .passage .play{margin-top:auto}
+ .passage-shots{grid-template-columns:1fr}
+}

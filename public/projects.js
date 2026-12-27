@@ -2,15 +2,15 @@
 const landscapePush = '2026-12-26T20:34:38Z';
 window.PROJECTS = [
   {
-    name: 'Terrarium', category: 'Living watershed · v42.0', pushedAt: landscapePush,
-    url: 'https://terrarium.bonsaitree.wiki', image: 'images/terrarium.webp',
+    name: 'Terrarium', category: 'Living watershed', pushedAt: landscapePush,
+    url: '/terrarium/', image: 'images/terrarium/autumn-lake.webp',
     description: 'I started with a river carving a canyon over millions of years. It grew into a simulation of how geology, ecosystems and civilizations shape one another.',
     now: 'Regional weather, shifting snowlines and rising mountains.',
     next: 'Distinct architecture for each region.',
   },
   {
     name: 'The Long Crossing', category: 'Idle sailing', pushedAt: '2026-12-26T21:00:57Z',
-    url: 'https://longcrossing.bonsaitree.wiki', image: 'images/longcrossing.webp',
+    url: '/longcrossing/', image: 'images/longcrossing/kingstown.png',
     description: 'An Oregon Trail-inspired idle game about sailing around the world in real time. Set standing orders that balance speed against risk.',
     now: 'Eight Caribbean islands and fourteen routes.',
     next: 'Cross-device saves and geographic charts.'
