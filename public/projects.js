@@ -12,8 +12,8 @@ window.PROJECTS = [
     name: 'The Long Crossing', category: 'Idle sailing',
     url: '/longcrossing/', image: 'images/longcrossing/bequia-at-dawn.webp',
     description: 'I wanted an idle game that felt like sailing. Think Oregon Trail on a sailboat, with the eventual goal of sailing around the world in real time.',
-    now: 'Fix up a secondhand sloop and sail between eight Caribbean islands.',
-    next: 'The sound of the wind shifting and the sails filling.'
+    now: 'Carry mail and passengers between eight Caribbean islands.',
+    next: 'More ways for the crew to get to know each other at sea.'
   },
   {
     id: 'hangar', active: true,
